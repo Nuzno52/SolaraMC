@@ -1,0 +1,6 @@
+{
+  "name": "Solara",
+  "description": "Космический Minecraft-сервер Solara с уникальным эффектом пролёта сквозь чёрную дыру.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
